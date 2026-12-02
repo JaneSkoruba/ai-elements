@@ -151,3 +151,10 @@ If you'd like to contribute to AI Elements, please follow these steps:
 ---
 
 Made with ❤️ by [Vercel](https://vercel.com)
+
+
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=JaneSkoruba/ai-elements&type=Date)](https://star-history.com/#JaneSkoruba/ai-elements&Date)
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
